@@ -116,3 +116,16 @@ Specialization: Cyber Security
 Movie poster images and movie search data are provided through the TMDB API.
 
 This product uses the TMDB API but is not endorsed or certified by TMDB.
+
+
+
+## 📸 Application Screenshots
+
+### 🏠 Homepage
+![CineMatch Homepage](screenshots/homepage.png)
+
+### 🎬 Movie Recommendations
+![Movie Recommendations](screenshots/recommendations.png)
+
+### ⭐ Movie Details
+![Movie Details](screenshots/movie-details.png)
